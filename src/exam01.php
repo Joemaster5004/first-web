@@ -40,6 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (!preg_match('/^[0-9]{1,20}$/', $stdid) || $stdname === '' || $validAge === false) {
         $error = 'กรุณากรอกข้อมูลให้ครบ โดยใช้รหัสนักศึกษาเป็นตัวเลขไม่เกิน 20 หลัก และอายุ 1–120 ปี';
     } else {
+        //สร้างอ๊อบเจคชืิ่อ std
         $std = new Student($stdid, $stdname, $validAge);
     }
 }

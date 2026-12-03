@@ -1,0 +1,9 @@
+<?php
+    //require_once __DIR__ . '/controllers/StudentController.php';
+    //$controller = new StudentController();
+    //$controller->index();
+
+    require_once __DIR__ . '/controllers/MajorController.php';
+    $controller = new MajorController();
+    $controller->index();
+?>
